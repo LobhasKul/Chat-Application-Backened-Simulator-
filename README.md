@@ -8,7 +8,7 @@ The system simulates core functionalities such as user registration, message que
 💬 Message Sending & Queuing (FIFO)
 📤 Message Delivery Simulation
 📜 Chat History Storage & Retrieval
-🌳 Group Structure using N-ary Tree
+🌳 Group Structure using Array Tree
 🖥️ GUI built with Java Swing
 🧠 Data Structures Used
 
